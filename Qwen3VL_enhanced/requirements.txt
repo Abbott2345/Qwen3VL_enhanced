@@ -1,0 +1,26 @@
+# Core deep learning framework
+torch>=2.1.0
+torchvision
+# Hugging Face ecosystem for models, training, and acceleration
+# qwen3-vl is a recent model, so a new version of transformers is required.
+transformers>=4.42.0
+accelerate>=0.29.0
+datasets>=2.18.0
+
+pillow
+# For video processing (reading frames from video files)
+# The headless version is recommended for server environments.
+opencv-python-headless
+
+# For parsing the YAML configuration files in the 'configs' directory
+pyyaml
+
+# For numerical operations, especially in data sampling
+numpy
+
+
+# For tokenization, specifically for Qwen models
+tiktoken
+
+# For progress bars in scripts (e.g., evaluate.py)
+tqdm

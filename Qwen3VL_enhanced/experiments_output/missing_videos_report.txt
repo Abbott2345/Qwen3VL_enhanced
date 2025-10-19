@@ -1,0 +1,12 @@
+Total unique missing videos found: 9
+These videos are referenced in the annotation files but do not exist at the expected paths.
+
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/1LxRUKMCsrM.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/2lHFKR2r65U.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/Db6SYxAfmPM.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/GridojtCXDE.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/HvQ7M9ibS_8.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/dl4NvSA3hRI.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/hM3j1SlUQd8.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/sbjVZBS383U.mp4
+./data/youcook2/YouCook2_asr_denseCap/youcook2_6fps_224/zJoy52YuVXs.mp4

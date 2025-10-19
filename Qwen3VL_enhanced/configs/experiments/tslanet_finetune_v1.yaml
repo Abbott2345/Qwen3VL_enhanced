@@ -1,0 +1,41 @@
+# configs/experiments/tslanet_finetune_v1.yaml
+
+# --- Experiment Metadata ---
+experiment_name: "qwen3vl_with_tslanet_v1"
+run_name: "lr_3e-5_bs_16_tslanet_layers_2"
+
+# --- Training Hyperparameters ---
+num_train_epochs: 3
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+learning_rate: 3.0e-5
+weight_decay: 0.01
+optimizer: "adamw_torch"
+lr_scheduler_type: "cosine"
+warmup_ratio: 0.03
+logging_steps: 10
+save_steps: 500
+save_total_limit: 3
+bf16: true
+
+# --- MODIFICATION: Added this line to solve the KeyError ---
+# This tells the Trainer not to remove columns that are not in the model's forward signature.
+# Our custom DataCollator needs these original columns ('frames', 'text') to work.
+remove_unused_columns: false
+
+# --- Reproducibility ---
+seed: 42
+
+# --- Custom Model Configuration ---
+model_custom_params:
+  tslanet:
+    num_layers: 2
+    compression_ratio: 4 
+  time_embedding:
+    max_video_seconds: 3600
+
+# --- Data Loading Configuration ---
+data_loader_params:
+  num_frames_to_sample: 96
+  num_workers: 4

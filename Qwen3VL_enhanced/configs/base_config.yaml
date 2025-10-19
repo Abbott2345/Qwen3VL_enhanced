@@ -1,0 +1,21 @@
+# configs/base_config.yaml
+
+# --- Model Configuration ---
+model_name_or_path: "model/Qwen3-VL-4B-Instruct"
+
+# --- Directory and Path Configuration ---
+# Root directory for all data. Video paths in your JSONs are relative to this folder.
+data_root: "./data"
+
+# MODIFICATION: Replaced directory list with a specific list of annotation files.
+# The data loader will now only load these three files.
+annotation_files:
+  - "data/VTG-IT/dense_video_caption/Youcook2/time_token.json"
+  - "data/VTG-IT/video_highlight_detection/QVHighlights/time_token.json"
+  - "data/VTG-IT/moment_retrieval/Charades/time_token.json"
+
+# Directory where training outputs will be saved
+output_dir: "./experiments_output"
+
+# --- Logging Configuration ---
+log_level: "info"
